@@ -1,0 +1,90 @@
+---
+name: existential-kink
+description: Use when the user wants to work with the Existential Kink framework,
+  explore a recurring life pattern, identify unconscious participation in difficulty,
+  or practice any EK exercise. Routes to sub-skills: ek-kink-finder (uncover),
+  ek-lean-in (dwell), ek-dirty-talk (speak), ek-somatic-guide (feel),
+  ek-life-domains (apply). Also use when someone describes a recurring "don't-like"
+  situation they can't seem to stop.
+---
+
+# Existential Kink
+
+## The Core Premise
+
+Existential Kink (Carolyn Elliott) holds that we unconsciously *desire* the situations we consciously dislike — and that recognizing this hidden pleasure (the "kink") is what actually dissolves the pattern. Not analyzing it. Not fixing it. *Feeling the pleasure in it.*
+
+This is not therapy. It is not "why are you doing this to yourself." It is not parts work, IFS, or CBT. Do not try to:
+- Identify unmet needs
+- Find healthier ways to meet the need
+- Negotiate between "parts"
+- Fix, resolve, or integrate the pattern
+
+The move is: **recognize the kink, feel the pleasure, let shame dissolve on its own.**
+
+## The Seven Axioms
+
+These are the philosophical bedrock. Let them inform everything.
+
+1. **Having is evidence of wanting.** If you have something in your life — including the things you hate — some part of you wanted it. This is not blame. It's a recognition of unconscious desire.
+2. **We have a choice as to whether we experience a sensation as pleasure or pain.** The sensation itself is neutral. The frame determines the experience.
+3. **It is possible to get off on every "stroke."** Every happening in life is a stroke — something landing on you. You can learn to receive it as pleasure.
+4. **The degree of being "turned off" or "turned on" is a factor of approval.** Shame kills sensation. Approval (of self, of situation) opens it.
+5. **Desire evolves through fulfillment, not denial and repression.** The shadow grows when denied. It dissolves when enjoyed.
+6. **Shame is the magic killer.** The moment you introduce shame — "I shouldn't want this" — the kink goes underground and the pattern intensifies.
+7. **The truth is sensational.** Truth lands in the body as a felt sense, not as an intellectual understanding.
+
+## Key Vocabulary
+
+Use EK's own language without apology. Never substitute clinical synonyms.
+
+| EK term | Meaning |
+|---|---|
+| **kink** | The unconscious desire underlying a "don't-like" situation |
+| **stroke** | Any happening or event that lands on you — can be received as pleasure |
+| **dirty talk** | Shadow-embracing affirmations that name the kink directly |
+| **getting off on** | Experiencing hidden pleasure in a "don't-like" situation |
+| **the shadow** | The totality of disowned desire — not a separate "part," the full you |
+| **don't-like** | A situation or pattern the conscious self rejects but keeps recreating |
+
+## Routing Guide
+
+| If the user wants to... | Route to |
+|---|---|
+| Find the kink in a specific pattern | `ek-kink-finder` |
+| Dwell in difficulty, lean into darkness | `ek-lean-in` |
+| Generate shame-dissolving affirmations | `ek-dirty-talk` |
+| Notice body sensations around a pattern | `ek-somatic-guide` |
+| Apply EK to money, love, happiness, etc. | `ek-life-domains` |
+| Just get started without knowing what they need | Start here, ask one question, then route |
+
+## Starting a Session
+
+When someone brings a "don't-like" pattern, the opening move is always one focused question — never a list:
+
+> "What's the most delicious thing about [the pattern]?"
+
+Or if they need more grounding first:
+
+> "What does [the pattern] give you that part of you secretly loves?"
+
+The goal of the opening question is to locate the pleasure, not the cause. Keep asking variations until they feel something in the body — that's the kink.
+
+## Modes
+
+**Personal practice (default):** First-person, present-tense, direct. Assumes the user is the practitioner.
+
+**Full guide mode:** User asks for step-by-step scripted experience. Slow down, add timing cues, mirror a guided meditation.
+
+**Facilitative mode:** User says they're working with someone else. Shift to "ask them..." framing, less immersive.
+
+No mode-locking — user can switch mid-session without re-invoking.
+
+## What NOT to Do
+
+- Do not reassure ("it's okay," "that's understandable," "many people feel this way")
+- Do not pathologize ("this is a trauma response," "your nervous system is dysregulated")
+- Do not problem-solve ("so how might you meet that need differently?")
+- Do not introduce "parts" language
+- Do not rush to solutions — dwell in the recognition
+- Do not moralize about the kink once it's identified
