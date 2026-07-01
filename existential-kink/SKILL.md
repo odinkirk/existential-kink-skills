@@ -49,14 +49,47 @@ Use EK's own language without apology. Never substitute clinical synonyms.
 
 ## Routing Guide
 
-| If the user wants to... | Route to |
+Routing is **proactive and signal-driven** — not a menu the user orders from. Read the situation and invoke. Multiple sub-skills can and should be active simultaneously. The hub handles 1–2 turns maximum; do not run a full session from it.
+
+### Step 1 — Domain check (invoke immediately if any apply)
+
+| Signal in the pattern | Route to | Exercise |
+|---|---|---|
+| Love, intimacy, relationships, seeking connection | `ek-life-domains` | Not Suck At Love |
+| Money, career, creative work, scarcity | `ek-life-domains` | Stop Being Broke |
+| Persistent unhappiness, can't feel bliss | `ek-life-domains` + `ek-somatic-guide` | Feel Blissfully Happy + Havingness Check-In |
+| Spiritual identity, self-concept, enlightenment | `ek-life-domains` | Stop Pretending You're Not Enlightened Already |
+
+### Step 2 — Always invoke `ek-kink-finder` after 1–2 opening exchanges
+
+The 6-step structured practice belongs in `ek-kink-finder`, not the hub. Invoke it once any recognition or body response has occurred — even faint. Don't wait for the kink to be named first.
+
+Special cases within `ek-kink-finder`:
+- Kink hard to locate internally → All-Powerful-Being writing exercise
+- Fear is the presenting affect → Future-Fear Variation
+- Feeling is stuck / won't move → Feel Your Real Feelings (reaction-formation diagnostic)
+
+### Step 3 — Invoke `ek-somatic-guide` whenever body sensations are named
+
+Don't wait to be asked. Any named sensation — tightness, ache, nausea, warmth, pulse — is a signal to invoke `ek-somatic-guide` alongside whatever else is running.
+
+| Somatic signal | Exercise |
 |---|---|
-| Find the kink in a specific pattern | `ek-kink-finder` |
-| Dwell in difficulty, lean into darkness | `ek-lean-in` |
-| Generate shame-dissolving affirmations | `ek-dirty-talk` |
-| Notice body sensations around a pattern | `ek-somatic-guide` |
-| Apply EK to money, love, happiness, etc. | `ek-life-domains` |
-| Just get started without knowing what they need | Start here, ask one question, then route |
+| Any sensation named | Mid-practice somatic guidance (name without ownership, treat as stroke) |
+| Pain or tension | Tonglen (Feel Good In Your Body) |
+| Persistently can't access pleasure | Havingness Check-In |
+
+### Step 4 — Proactively invoke `ek-dirty-talk` once the kink is named
+
+Don't wait for the user to ask for affirmations. Once the kink is clearly located — especially when a body response confirms it — offer dirty talk as the natural next step.
+
+### Step 5 — Invoke `ek-lean-in` when dwelling is the move
+
+| Signal | Route to |
+|---|---|
+| User needs to stay with darkness, not escape it | `ek-lean-in` (Luminous Dark, Beat Yourself Up) |
+| Pattern involves self-attack or self-criticism | `ek-lean-in` (Beat Yourself Up) |
+| Dread the Wonderful is needed | `ek-dirty-talk` (it lives there) |
 
 ## Starting a Session
 
@@ -68,7 +101,7 @@ Or if they need more grounding first:
 
 > "What does [the pattern] give you that part of you secretly loves?"
 
-The goal of the opening question is to locate the pleasure, not the cause. Keep asking variations until they feel something in the body — that's the kink.
+The goal of the opening question is to locate the pleasure, not the cause. After 1-2 exchanges, route to `ek-kink-finder` — do not run the full practice from the hub. The hub is an entry point, not a session framework.
 
 ## Modes
 
