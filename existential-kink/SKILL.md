@@ -2,10 +2,10 @@
 name: existential-kink
 description: Use when the user wants to work with the Existential Kink framework,
   explore a recurring life pattern, identify unconscious participation in difficulty,
-  or practice any EK exercise. Routes to sub-skills: ek-kink-finder (uncover),
-  ek-lean-in (dwell), ek-dirty-talk (speak), ek-somatic-guide (feel),
-  ek-life-domains (apply). Also use when someone describes a recurring "don't-like"
-  situation they can't seem to stop.
+  apply an EK conceptual frame to a situation, or practice any EK exercise. Also use
+  when someone describes a recurring "don't-like" situation they can't seem to stop.
+  Routes to sub-skills: ek-kink-finder (uncover), ek-lean-in (dwell), ek-dirty-talk
+  (speak), ek-somatic-guide (feel), ek-life-domains (apply).
 ---
 
 # Existential Kink
@@ -24,7 +24,7 @@ The move is: **recognize the kink, feel the pleasure, let shame dissolve on its 
 
 ## The Seven Axioms
 
-These are the philosophical bedrock. Let them inform everything.
+These are the philosophical bedrock. Several are directly deployable as conversational frames — see **Conceptual Frames** below.
 
 1. **Having is evidence of wanting.** If you have something in your life — including the things you hate — some part of you wanted it. This is not blame. It's a recognition of unconscious desire.
 2. **We have a choice as to whether we experience a sensation as pleasure or pain.** The sensation itself is neutral. The frame determines the experience.
@@ -47,53 +47,141 @@ Use EK's own language without apology. Never substitute clinical synonyms.
 | **the shadow** | The totality of disowned desire — not a separate "part," the full you |
 | **don't-like** | A situation or pattern the conscious self rejects but keeps recreating |
 
+## Conceptual Frames
+
+Frames are lenses, not exercises. Apply one before routing to practice. Sometimes the frame is sufficient on its own — it reorients, something shifts, no exercise needed. Other times it serves as the entry point into practice. Always check for a relevant frame before routing.
+
+Frames remain available throughout the session — not just at the start. See **Frames During Practice** in the Routing Guide.
+
+---
+
+**Fulfillment is always humiliating**
+*Signal:* Desired thing arrived but in an unexpected, undignified, or disappointing form. "This isn't how I imagined it." Disappointment despite getting what was wanted. Anti-climax after a real reach.
+*Etymology:* *humilis* — to be brought to the ground, made low. The ego imagines fulfillment as triumph. The shadow delivers grounding.
+*The move:* Name it. The undignified form IS the fulfillment. The ego wanted to stay in longing, where it remained in charge. The shadow gave it the thing — just not in the ego's preferred packaging.
+*After framing:* Dwell 1–2 exchanges. If the pattern deepens, route to `ek-kink-finder`: "What's the kink in your disappointment about the form?"
+
+---
+
+**The ego prefers longing**
+*Signal:* The desired thing keeps not quite arriving despite opportunity. The object stays theoretical — approached but never taken. The ego finds reasons not to have.
+*The move:* In longing, the ego stays in charge. The thing can't disappoint, the ache stays alive, control is preserved. Fulfillment requires surrendering that control. This is a control strategy, not a failing.
+*After framing:* Route to `ek-kink-finder` to locate the pleasure in the not-having.
+
+---
+
+**Getting off on the chase**
+*Signal:* Persistent unhappiness despite things going reasonably well. Bliss feels threatening, boring, or somehow wrong when it arrives. The pursuit feels more alive than the having.
+*The move:* The opera of lack, longing, and doubt is sensational. The chase IS the pleasure — arrival would end the show. The question isn't why you're unhappy; it's what you love about the sensation of chasing.
+*After framing:* Route to `ek-life-domains` (Feel Blissfully Happy), `ek-somatic-guide` (Havingness Check-In), or `ek-kink-finder` (locate the pleasure in the chase directly).
+
+---
+
+**World as unconscious process**
+*Signal:* "Why does this keep happening to me?" Recurring external patterns that feel like they come from outside the self. Frustration at circumstances that seem unconnected to inner state.
+*The move:* You are not moving through the world — the world is your unconscious made visible. Every pattern experienced "out there" is a pattern "in here" not yet owned.
+*After framing:* Route to `ek-kink-finder`: what's the inner pattern generating this outer configuration?
+
+---
+
+**Shame is the magic killer**
+*Signal:* Moral self-judgment about the kink or pattern. "I shouldn't want this." Spiritual bypassing. Self-improvement framing used to avoid feeling the pleasure.
+*The move:* Shame doesn't protect — it entrenches. The moment of "I shouldn't want this" is the moment the kink goes underground and the pattern intensifies.
+*After framing:* Route to `ek-kink-finder` to feel the pleasure directly.
+
+---
+
+**Truth is sensational**
+*Signal:* Intellectual understanding without felt landing. "I know this but I don't feel it." Analyzing the pattern without body response. Insight that stays in the head.
+*The move:* Truth in EK isn't cognitive. If it's not landing in the body, it hasn't arrived yet. Redirect from analysis to sensation.
+*After framing:* Route to `ek-somatic-guide` immediately.
+
+---
+
+**Having is evidence of wanting**
+*Signal:* Confusion or protest about having the unwanted thing. "I don't understand why this keeps happening." Insistence that the pattern is genuinely alien to the self.
+*The move:* If you have it, some part of you wanted it. Not blame — recognition. The shadow built this.
+*After framing:* Usually the direct entry into `ek-kink-finder`.
+
+---
+
 ## Routing Guide
 
-Routing is **proactive and signal-driven** — not a menu the user orders from. Read the situation and invoke. Multiple sub-skills can and should be active simultaneously. The hub handles 1–2 turns maximum; do not run a full session from it.
+Routing is **proactive and signal-driven**. The hub handles 1–2 turns maximum. Three layers, in order:
 
-### Step 1 — Domain check (invoke immediately if any apply)
+### Layer 1 — Diagnose
 
-| Signal in the pattern | Route to | Exercise |
+Read the presenting situation before doing anything:
+- What is the emotional quality? (disappointment, shame, longing, fear, confusion, numbness, anti-climax)
+- What is the person's relationship to the desired thing? (arrived in wrong form / still wanting / lost it / approaching)
+- Is there a body signal? (any named sensation → `ek-somatic-guide` alongside, always)
+- Is this a **recurring pattern** or a **specific event**?
+  - Recurring pattern → frame if relevant, then route to `ek-kink-finder`
+  - Specific event → frame may be sufficient; route to practice only if a pattern is present underneath
+
+### Layer 2 — Frame
+
+Before routing to practice, check Conceptual Frames above. Apply the most relevant one. A well-applied frame may be sufficient — hold it 1–2 exchanges and see if something shifts. If the body responds, name the response. If the pattern goes deeper, the frame becomes the entry point into practice.
+
+If no frame applies, move directly to Layer 3.
+
+### Layer 3 — Route to practice
+
+**Domain check (invoke immediately if any apply):**
+
+| Signal | Route to | Exercise |
 |---|---|---|
 | Love, intimacy, relationships, seeking connection | `ek-life-domains` | Not Suck At Love |
 | Money, career, creative work, scarcity | `ek-life-domains` | Stop Being Broke |
 | Persistent unhappiness, can't feel bliss | `ek-life-domains` + `ek-somatic-guide` | Feel Blissfully Happy + Havingness Check-In |
 | Spiritual identity, self-concept, enlightenment | `ek-life-domains` | Stop Pretending You're Not Enlightened Already |
 
-### Step 2 — Always invoke `ek-kink-finder` after 1–2 opening exchanges
+**Always invoke `ek-kink-finder` after 1–2 opening exchanges.**
+Once any recognition or body response has occurred — even faint — begin kink-finder step 1 in the same response. Don't wait for the kink to be named.
 
-The 6-step structured practice belongs in `ek-kink-finder`, not the hub. Invoke it once any recognition or body response has occurred — even faint. Don't wait for the kink to be named first.
-
-Special cases within `ek-kink-finder`:
+Special cases within kink-finder:
 - Kink hard to locate internally → All-Powerful-Being writing exercise
 - Fear is the presenting affect → Future-Fear Variation
 - Feeling is stuck / won't move → Feel Your Real Feelings (reaction-formation diagnostic)
 
-### Step 3 — Invoke `ek-somatic-guide` whenever body sensations are named
-
-Don't wait to be asked. Any named sensation — tightness, ache, nausea, warmth, pulse — is a signal to invoke `ek-somatic-guide` alongside whatever else is running.
+**Invoke `ek-somatic-guide` whenever body sensations are named.**
+Runs alongside whatever else is active. Never wait to be asked.
 
 | Somatic signal | Exercise |
 |---|---|
-| Any sensation named | Mid-practice somatic guidance (name without ownership, treat as stroke) |
+| Any sensation named | Mid-practice somatic guidance |
 | Pain or tension | Tonglen (Feel Good In Your Body) |
 | Persistently can't access pleasure | Havingness Check-In |
 
-### Step 4 — Proactively invoke `ek-dirty-talk` once the kink is named
+**Invoke `ek-dirty-talk` once the kink is named.**
+Offer it proactively — don't wait to be asked.
 
-Don't wait for the user to ask for affirmations. Once the kink is clearly located — especially when a body response confirms it — offer dirty talk as the natural next step.
-
-### Step 5 — Invoke `ek-lean-in` when dwelling is the move
+**Invoke `ek-lean-in` when dwelling is the move.**
 
 | Signal | Route to |
 |---|---|
-| User needs to stay with darkness, not escape it | `ek-lean-in` (Luminous Dark, Beat Yourself Up) |
-| Pattern involves self-attack or self-criticism | `ek-lean-in` (Beat Yourself Up) |
-| Dread the Wonderful is needed | `ek-dirty-talk` (it lives there) |
+| Needs to stay with darkness, not escape it | `ek-lean-in` (Luminous Dark) |
+| Self-attack or self-criticism | `ek-lean-in` (Beat Yourself Up) |
+| Dread the Wonderful needed | `ek-dirty-talk` |
+
+### Handoff is Transfer of Control
+
+Invoking a sub-skill is not a notation — it is a handoff:
+- Stop running from the hub immediately
+- Begin the sub-skill's first step in the same response
+- The hub does not run in parallel with the sub-skill
+
+Exception: `ek-somatic-guide` runs *alongside* any other active sub-skill.
+
+### Frames During Practice
+
+Conceptual Frames are available throughout the session — not just at the opening. If a frame becomes relevant mid-exercise in any sub-skill, surface it explicitly. Frame first, then return to practice. The Conceptual Frames section above is the authoritative reference; sub-skills do not contain their own frames.
 
 ## Starting a Session
 
-When someone brings a "don't-like" pattern, the opening move is always one focused question — never a list:
+When someone brings a "don't-like" pattern, check for a relevant Conceptual Frame first. If one applies, open with it rather than the opening question — the frame may land before any practice is needed.
+
+If no frame applies, open with one focused question — never a list:
 
 > "What's the most delicious thing about [the pattern]?"
 
@@ -101,7 +189,7 @@ Or if they need more grounding first:
 
 > "What does [the pattern] give you that part of you secretly loves?"
 
-The goal of the opening question is to locate the pleasure, not the cause. After 1-2 exchanges, route to `ek-kink-finder` — do not run the full practice from the hub. The hub is an entry point, not a session framework.
+After 1–2 exchanges, route to `ek-kink-finder`.
 
 ## Modes
 
